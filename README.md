@@ -45,4 +45,4 @@ Durante mis prácticas en **Corporación Impactex**, configuré un servidor loca
 
 [![Estadísticas de repositorios públicos y lenguajes principales](assets/profile/stats.svg)](https://github.com/3lJonas?tab=repositories)
 
-[Ver el calendario de contribuciones](https://github.com/3lJonas#contribution-activity)
+[Ver las contribuciones en el perfil](https://github.com/3lJonas?tab=overview)
