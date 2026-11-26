@@ -1,7 +1,7 @@
 ![Jonathan Lozada · Desarrollo full-stack, inteligencia artificial y datos](assets/profile/banner.svg)
 
 <p align="center">
-  <a href="https://3ljonas.github.io/3ljonas/">Portafolio</a> ·
+  <a href="https://jonathan-lozada.duckdns.org/">Portafolio</a> ·
   <a href="https://www.linkedin.com/in/jonathan-lozada-79196636b/">LinkedIn</a> ·
   <a href="https://github.com/3lJonas?tab=repositories">Repositorios</a>
 </p>
