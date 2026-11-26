@@ -1,151 +1,48 @@
+![Jonathan Lozada · Desarrollo full-stack, inteligencia artificial y datos](assets/profile/banner.svg)
+
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1350&q=80" alt="Banner" width="100%" height="300px" />
+  <a href="https://3ljonas.github.io/3ljonas/">Portafolio</a> ·
+  <a href="https://www.linkedin.com/in/jonathan-lozada-79196636b/">LinkedIn</a> ·
+  <a href="https://github.com/3lJonas?tab=repositories">Repositorios</a>
 </p>
 
-# Hi, I'm Jonathan Lozada 👋
+## Sobre mí
 
-## <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" width="30"/> About Me
+Soy desarrollador full-stack en **ARCM Solutions** y estudio Ingeniería de Software en la **Universidad Técnica de Ambato, Ecuador**. Desarrollo aplicaciones web, APIs e integraciones de datos. También experimento con modelos de lenguaje locales en Ollama y con arquitecturas RAG para consultar documentos.
 
-I'm a committed and responsible **Software Engineering student** at the Universidad Técnica de Ambato (Ecuador), passionate about developing robust and scalable software solutions. 
+Durante mis prácticas en **Corporación Impactex**, configuré un servidor local para una plataforma de aprendizaje e implementé acceso remoto con Cloudflare Tunnel y control de acceso basado en roles.
 
-I have hands-on experience in **full-stack development, data analysis, CI/CD pipelines, containerization**, and **distributed database management**. I enjoy collaborating with developers to bring innovative ideas to life and continuously expand my knowledge in the world of technology.
+## Proyectos destacados
 
-> _I work with the method K.I.S.S (KEEP IT SIMPLE STUPID)_
+| Proyecto | Qué hice |
+| --- | --- |
+| **MAO · Comercio electrónico multitienda** | Diseñé e implementé infraestructura en la nube con PostgreSQL y Cloudflare R2. Integré pagos en el entorno de pruebas de PayPhone y facturación electrónica. |
+| **CMStock · Gestión de inventario** | Lideré técnicamente el segundo sprint. El equipo entregó operaciones CRUD, funcionalidades de PWA y un módulo de búsqueda avanzada. |
+| **IA y aprendizaje automático** | Trabajé en el procesamiento de conjuntos de datos, el diseño de arquitecturas RAG y la preparación de imágenes para redes neuronales. |
 
----
+### Código en GitHub
 
-### 🎓 Education & Certifications
+| Proyecto | Tecnologías | Repositorios |
+| --- | --- | --- |
+| **GPIS · Aplicación web** | React, Vite, Tailwind CSS, Express y Sequelize | [Frontend](https://github.com/3lJonas/Proyecto_GPIS_Frontend) · [Backend](https://github.com/3lJonas/Proyecto_GPIS_Backend) |
+| **Control de combustible** | React y Vite en el frontend | [Frontend](https://github.com/3lJonas/Proyecto_Frontend_Control_De_Combustible) · [Backend](https://github.com/3lJonas/Proyecto_Control_De_Combustible_Backend) |
+| **Aplicaciones distribuidas** | API REST con C#, ASP.NET Core y Docker | [Código](https://github.com/3lJonas/Soa-ApiRestFul-Multiplataforma) |
 
-- **Engineering in Software** – Universidad Técnica de Ambato  
-  Focused on backend & frontend development, database systems, distributed systems, and data analytics.
+## Tecnologías
 
-- <a href="https://drive.google.com/file/d/1EOgNsIl8OTLSk49Ue122LplQVcX8OMhN/view? usp=sharing">**📊 Business Intelligence & Analytics**</a> – SQL Server, Power BI, Tableau | ETL processes, Dashboard creation, and Data Analytics
----
+| Área | Herramientas |
+| --- | --- |
+| **Frontend** | React, Angular, Vite, Tailwind CSS |
+| **Backend y bases de datos** | Node.js, Express, C# / .NET, PostgreSQL, SQL Server, Neon |
+| **IA y análisis de datos** | Ollama, RAG, Python, Power BI, Tableau |
+| **Infraestructura** | Docker, GitHub, Cloudflare R2 y Tunnel, Railway, Vercel |
 
-### 🛠️ Tech Stack
+## Certificaciones
 
-#### **Languages**
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="36" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="36" alt="JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="36" alt="TypeScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="36" alt="PHP"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" alt="Python"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="36" alt="Kotlin"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="36" alt="C#"/>
-</p>
+- **Especialización Internacional en Business Intelligence y Analytics** · GEM Training & Consulting Service · 200 horas · agosto–septiembre de 2025. Módulos de SQL Server, Power BI y Tableau.
 
-#### **Frontend**
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="36" alt="HTML5"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="36" alt="CSS3"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="36" alt="React"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" width="36" alt="Angular"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="36" alt="React Native"/>
-</p>
+## Actividad en GitHub
 
-#### **Backend & Frameworks**
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="36" alt="Spring Boot"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="36" alt="Node.js"/>
-</p>
+[![Estadísticas de repositorios públicos y lenguajes principales](assets/profile/stats.svg)](https://github.com/3lJonas?tab=repositories)
 
-- REST APIs, OOP, MVC Design Patterns
-- Spring Boot (Java)
-
-#### **Databases & Data Management**
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="36" alt="MySQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="36" alt="PostgreSQL"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="36" alt="MongoDB"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="36" alt="SQLite"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="36" alt="SQL Server"/>
-</p>
-
-- Distributed Databases
-- Database Replication
-- MongoDB, PostgreSQL, MySQL, SQL Server, SQLite
-
-#### **DevOps & Tools**
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="36" alt="Docker"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" alt="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="36" alt="GitHub"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="36" alt="VS Code"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="36" alt="IntelliJ"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="36" alt="Visual Studio"/>
-</p>
-
-- Docker (Containers & Images)
-- CI/CD Pipelines
-- Git & GitHub (Version Control)
-
-#### **Testing & QA**
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" width="36" alt="Selenium"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" alt="Python"/>
-</p>
-
-- System Testing with Selenium (Python)
-- Automated Web Testing
-
-#### **Data Analytics & Business Intelligence**
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="36" alt="Pandas"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="36" alt="NumPy"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" width="36" alt="Power BI"/>
-</p>
-
-- **Power BI:** ETL Processes, Dashboard Creation, Data Visualization
-- **Python:** Pandas, NumPy, Scikit-learn
-- Data Analysis & Business Intelligence
-
----
-
-### 🚀 What I Do
-
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" align="right">
-
-- 🏗️ Build efficient and scalable **full-stack applications** with Angular, React Native, and Spring Boot
-- 🔌 Design and implement **RESTful APIs** with best practices
-- 🗄️ Work with **distributed databases**, replication, and NoSQL (MongoDB)
-- 🐳 Create and manage **Docker containers and images** for deployment
-- 🧪 Develop **automated system tests** using Selenium and Python
-- 📊 Perform **ETL processes** and create interactive **dashboards in Power BI**
-- 🔄 Implement **CI/CD pipelines** for continuous integration and deployment
-- 👥 Collaborate with teams to deliver high-quality software products
-- 📚 Continuously learn and apply new technologies and best practices
-
----
-
-### 📫 Contact
-
-<p>
-  <a href="mailto:jona16lozada@gmail.com">
-    <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" width="30" alt="Email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/3lJonas">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="30" alt="GitHub"/>
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/jonathanlozada">
-    <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="30" alt="LinkedIn"/>
-  </a>
-</p>
-
----
-
-Feel free to explore my repositories to see some of the projects I've worked on.   
-Don't hesitate to reach out if you have any questions or if you'd like to collaborate on a project!
-
----
-
-> _"Simple is better than complex." — Zen of Python_
-
----
-
-**Last Updated:** December 11, 2025
-
-
-
+[Ver el calendario de contribuciones](https://github.com/3lJonas#contribution-activity)

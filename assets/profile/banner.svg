@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="264" viewBox="0 0 920 264" role="img" aria-labelledby="title desc">
+  <title id="title">Jonathan Lozada</title>
+  <desc id="desc">Desarrollo full-stack, inteligencia artificial y datos. Ambato, Ecuador.</desc>
+  <defs>
+    <linearGradient id="background" x2="100%" y2="100%">
+      <stop stop-color="#081725"/>
+      <stop offset="1" stop-color="#122c3a"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#38ddbe" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#38ddbe" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#83b8c2" stroke-opacity=".15"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="918" height="262" rx="22"/></clipPath>
+    <mask id="grid-fade">
+      <linearGradient id="fade">
+        <stop offset=".48" stop-color="black"/>
+        <stop offset=".83" stop-color="white"/>
+      </linearGradient>
+      <rect width="920" height="264" fill="url(#fade)"/>
+    </mask>
+  </defs>
+  <style>
+    .signal {
+      stroke-dasharray: 11 500;
+      stroke-dashoffset: 8;
+    }
+    .node { opacity: .82; }
+    @media (prefers-reduced-motion: no-preference) {
+      .signal { animation: flow 4.8s linear; }
+      .signal-alt { animation-delay: -1.6s; }
+      .node { animation: pulse 2.4s ease-in-out 2; }
+    }
+    @keyframes flow {
+      from { stroke-dashoffset: 8; }
+      to { stroke-dashoffset: -502; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: .5; }
+      50% { opacity: 1; }
+    }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="920" height="264" fill="url(#background)"/>
+    <ellipse cx="760" cy="126" rx="320" ry="214" fill="url(#glow)"/>
+    <rect width="920" height="264" fill="url(#grid)" mask="url(#grid-fade)"/>
+    <path d="M48 64h36" stroke="#5de4c5" stroke-width="3" stroke-linecap="round"/>
+    <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+      <text x="48" y="131" fill="#f2fafc" font-size="58" font-weight="750">Jonathan Lozada</text>
+      <text x="51" y="176" fill="#97f0de" font-size="25" font-weight="600">Full-stack · IA · Datos</text>
+      <text x="51" y="211" fill="#b1c6d6" font-size="17">Ambato, Ecuador</text>
+    </g>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M533 191h46l44-45h67l49-49h103" stroke="#427974" stroke-width="2"/>
+      <path d="M542 74h48l42 43h97l43 44h81" stroke="#427974" stroke-width="2"/>
+      <path d="M621 191h56l26 26h41l30-31h51" stroke="#2f535b"/>
+      <path class="signal" d="M533 191h46l44-45h67l49-49h103" stroke="#68f5d4" stroke-width="3"/>
+      <path class="signal signal-alt" d="M542 74h48l42 43h97l43 44h81" stroke="#efc787" stroke-width="3"/>
+    </g>
+    <g fill="#122c3a" stroke="#72d6c7" stroke-width="2">
+      <circle cx="533" cy="191" r="4"/>
+      <circle cx="542" cy="74" r="4"/>
+      <circle cx="853" cy="161" r="4"/>
+      <circle cx="623" cy="146" r="4"/>
+    </g>
+    <circle class="node" cx="842" cy="97" r="7" fill="#68f5d4"/>
+    <circle cx="632" cy="117" r="4" fill="#efc787"/>
+  </g>
+  <rect x="1" y="1" width="918" height="262" rx="22" fill="none" stroke="#3b5967" stroke-width="2"/>
+</svg>
